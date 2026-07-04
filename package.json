@@ -1,0 +1,26 @@
+{
+  "name": "anti-harm-light",
+  "version": "1.0.0",
+  "main": "main.js",
+  "description": "ANTI HARM LIGHT",
+  "author": "Teddy <teddy@example.com>",
+  "homepage": "https://github.com/teddy/anti-harm-light",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.teddy.antiharmlight",
+    "productName": "ANTI_HARM_LIGHT",
+    "linux": {
+      "target": ["deb"],
+      "maintainer": "Teddy <teddy@example.com>",
+      "category": "Utility",
+      "icon": "image/icon.png"
+    }
+  }
+}
